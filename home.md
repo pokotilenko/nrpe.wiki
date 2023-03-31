@@ -4,6 +4,11 @@ This repository is a fork of:
 
 https://github.com/NagiosEnterprises/nrpe
 
+Mirrors of this repository:
+
+- https://gitlab.com/pokotilenko/packaging/nrpe/-/wikis
+- https://github.com/pokotilenko/nrpe/wiki
+
 The goal of this repository is to address some issues with upstream versions and Linux distributions' packaging.
 
 # Plugin output size limitation
