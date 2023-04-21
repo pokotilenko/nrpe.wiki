@@ -22,10 +22,10 @@ This repository contains branches of different NRPE versions with fixes applied 
 
 | Version | Tag with fixed source |
 |---------|-----------------------|
-| 2.15 | [release/2.15+largeperfdata+20230320+7818ada](https://gitlab.com/pokotilenko/packaging/nrpe/-/tree/release/2.15+largeperfdata+20230320+7818ada?ref_type=tags) |
-| 3.2.1 | [release/3.2.1+largeperfdata+20230323+a1677e8](https://gitlab.com/pokotilenko/packaging/nrpe/-/tree/release/3.2.1+largeperfdata+20230323+a1677e8?ref_type=tags) |
-| 4.0.3 | [release/4.0.3+largeperfdata+20230320+89c6778](https://gitlab.com/pokotilenko/packaging/nrpe/-/tree/release/4.0.3+largeperfdata+20230320+89c6778?ref_type=tags) |
-| 4.1.0 | [release/4.1.0+largeperfdata+20230320+a2875f2](https://gitlab.com/pokotilenko/packaging/nrpe/-/tree/release/4.1.0+largeperfdata+20230320+a2875f2?ref_type=tags) |
+| 2.15 | release/2.15+largeperfdata+20230320+7818ada |
+| 3.2.1 | release/3.2.1+largeperfdata+20230323+a1677e8 |
+| 4.0.3 | release/4.0.3+largeperfdata+20230320+89c6778 |
+| 4.1.0 | release/4.1.0+largeperfdata+20230320+a2875f2 |
 
 # Command args
 
@@ -48,10 +48,10 @@ This repository contains branches for Debian source packages of different NRPE v
 
 | Upstream version | Debian source tag |
 |------------------|-------------------|
-| 2.15 | [debian/2.15+largeperfdata+20230320+7818ada-1](https://gitlab.com/pokotilenko/packaging/nrpe/-/tree/debian/2.15+largeperfdata+20230320+7818ada-1?ref_type=tags) |
-| 3.2.1 | [debian/3.2.1+largeperfdata+20230323+a1677e8-1](https://gitlab.com/pokotilenko/packaging/nrpe/-/tree/debian/3.2.1+largeperfdata+20230323+a1677e8-1?ref_type=tags) |
-| 4.0.3 | [debian/4.0.3+largeperfdata+20230320+89c6778-1](https://gitlab.com/pokotilenko/packaging/nrpe/-/tree/debian/4.0.3+largeperfdata+20230320+89c6778-1?ref_type=tags) |
-| 4.1.0 | [debian/4.1.0+largeperfdata+20230320+a2875f2-1](https://gitlab.com/pokotilenko/packaging/nrpe/-/tree/debian/4.1.0+largeperfdata+20230320+a2875f2-1?ref_type=tags) |
+| 2.15 | debian/2.15+largeperfdata+20230320+7818ada-1 |
+| 3.2.1 | debian/3.2.1+largeperfdata+20230323+a1677e8-1 |
+| 4.0.3 | debian/4.0.3+largeperfdata+20230320+89c6778-1 |
+| 4.1.0 | debian/4.1.0+largeperfdata+20230320+a2875f2-1 |
 
 # Build
 
