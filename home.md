@@ -6,12 +6,12 @@ https://github.com/NagiosEnterprises/nrpe
 
 Mirrors of this repository:
 
-- gitlab.com: [project](https://gitlab.com/pokotilenko/packaging/nrpe), [wiki](https://gitlab.com/pokotilenko/packaging/nrpe/-/wikis)
+- gitlab.com: [project](https://gitlab.com/pokotilenko/forks/nrpe), [wiki](https://gitlab.com/pokotilenko/forks/nrpe/-/wikis)
 - github.com: [project](https://github.com/pokotilenko/nrpe), [wiki](https://github.com/pokotilenko/nrpe/wiki)
 
 The goal of this repository is to address some issues with upstream versions and Linux distributions' packaging for the **Nagios plugin multiquery library** (libnagios-plugin-mq) project which is available at:
 
-- gitlab.com: [project/readme](https://gitlab.com/pokotilenko/monitoring/libs/libnagios-plugin-mq), [issues](https://gitlab.com/pokotilenko/monitoring/libs/libnagios-plugin-mq/-/issues), [wiki/documentation](https://gitlab.com/pokotilenko/monitoring/libs/libnagios-plugin-mq/-/wikis)
+- gitlab.com: [project/readme](https://gitlab.com/pokotilenko/monitoring/nagios_mq/libnagios-plugin-mq), [issues](https://gitlab.com/pokotilenko/monitoring/nagios_mq/libnagios-plugin-mq/-/issues), [wiki/documentation](https://gitlab.com/pokotilenko/monitoring/nagios_mq/libnagios-plugin-mq/-/wikis)
 - github.com: [project/readme](https://github.com/pokotilenko/libnagios-plugin-mq), [wiki/documentation](https://github.com/pokotilenko/libnagios-plugin-mq/wiki)
 
 # Plugin output size limitation
